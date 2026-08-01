@@ -1,5 +1,3 @@
-# Troubleshooting
-
 ## At the event
 
 **The "ready" banner never appears.**
