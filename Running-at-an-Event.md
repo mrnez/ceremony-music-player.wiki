@@ -1,5 +1,3 @@
-# Running at an Event
-
 The run-of-show for whoever plays the music. Worth handing to volunteers.
 
 ## Setup (with a signal)
