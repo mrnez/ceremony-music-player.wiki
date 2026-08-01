@@ -1,5 +1,3 @@
-# Setup with nginx
-
 On Debian/Ubuntu. Put `index.html` **and your audio files together** in one web
 root, e.g. `/var/www/ceremony/`.
 
