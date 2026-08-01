@@ -1,5 +1,3 @@
-# Customizing the Page
-
 Everything you'll want to change is in `index.html`.
 
 ## Audio files
