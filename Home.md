@@ -10,9 +10,9 @@ or be put in Airplane Mode on purpose — and playback still works.
 
 ## Start here
 
-- **[[Setup with nginx]]** or **[[Setup with Apache|Setup-with-Apache]]** — get it hosted and password-protected
-- **[[Customizing the Page|Customizing-the-Page]]** — your tracks, labels, logo, and colours
-- **[[Running at an Event|Running-at-an-Event]]** — the run-of-show for whoever plays the music
+- **[[Setup with nginx]]** or **[[Setup with Apache]]** — get it hosted and password-protected
+- **[[Customizing the Page]]** — your tracks, labels, logo, and colours
+- **[[Running at an Event]]** — the run-of-show for whoever plays the music
 - **[[Troubleshooting]]** — the things that actually go wrong on the day
 
 ## How it works
